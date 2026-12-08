@@ -1,0 +1,285 @@
+{
+  "title": "Inventario degli arredi scolastici",
+  "description": "Catalogo degli arredi per aula, quantità e stato di conservazione, con pagine dedicate alle dotazioni e agli interventi necessari.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "arredi-per-aula",
+      "title": "Arredi per aula",
+      "description": "Panoramica degli arredi suddivisi per aula e categoria.",
+      "metrics": [
+        {
+          "label": "Arredi registrati",
+          "value": "48"
+        },
+        {
+          "label": "In buono stato",
+          "value": "31"
+        },
+        {
+          "label": "Da verificare",
+          "value": "11"
+        },
+        {
+          "label": "Da riparare",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Aula",
+        "Categoria",
+        "Arredo",
+        "Quantità",
+        "Stato di conservazione"
+      ],
+      "rows": [
+        [
+          "Aula Lumo",
+          "Sedute",
+          "Sedia impilabile",
+          "24",
+          "Buono"
+        ],
+        [
+          "Aula Lumo",
+          "Tavoli",
+          "Tavolo modulare",
+          "12",
+          "Buono"
+        ],
+        [
+          "Aula Vela",
+          "Sedute",
+          "Sedia impilabile",
+          "22",
+          "Da verificare"
+        ],
+        [
+          "Aula Vela",
+          "Tavoli",
+          "Banco singolo",
+          "18",
+          "Buono"
+        ],
+        [
+          "Aula Nubi",
+          "Contenitori",
+          "Armadio basso",
+          "3",
+          "Da riparare"
+        ],
+        [
+          "Aula Nubi",
+          "Sedute",
+          "Sedia impilabile",
+          "20",
+          "Buono"
+        ],
+        [
+          "Aula Riva",
+          "Tavoli",
+          "Tavolo modulare",
+          "10",
+          "Da verificare"
+        ],
+        [
+          "Aula Riva",
+          "Contenitori",
+          "Scaffale aperto",
+          "4",
+          "Buono"
+        ]
+      ],
+      "form": [
+        "Aula",
+        "Categoria",
+        "Arredo",
+        "Quantità",
+        "Stato di conservazione"
+      ]
+    },
+    {
+      "id": "dotazioni-comuni",
+      "title": "Dotazioni comuni",
+      "description": "Arredi presenti negli spazi condivisi della scuola.",
+      "metrics": [
+        {
+          "label": "Spazi censiti",
+          "value": "8"
+        },
+        {
+          "label": "Arredi disponibili",
+          "value": "37"
+        },
+        {
+          "label": "In buono stato",
+          "value": "26"
+        }
+      ],
+      "columns": [
+        "Spazio",
+        "Categoria",
+        "Arredo",
+        "Quantità",
+        "Stato di conservazione"
+      ],
+      "rows": [
+        [
+          "Biblioteca Lume",
+          "Sedute",
+          "Sedia imbottita",
+          "16",
+          "Buono"
+        ],
+        [
+          "Biblioteca Lume",
+          "Tavoli",
+          "Tavolo lettura",
+          "4",
+          "Da verificare"
+        ],
+        [
+          "Atrio Vela",
+          "Sedute",
+          "Panca modulare",
+          "3",
+          "Buono"
+        ],
+        [
+          "Atrio Vela",
+          "Contenitori",
+          "Armadio basso",
+          "2",
+          "Da riparare"
+        ],
+        [
+          "Laboratorio Nubi",
+          "Tavoli",
+          "Tavolo da lavoro",
+          "6",
+          "Buono"
+        ],
+        [
+          "Laboratorio Nubi",
+          "Sedute",
+          "Sgabello regolabile",
+          "8",
+          "Da verificare"
+        ],
+        [
+          "Sala Riva",
+          "Contenitori",
+          "Scaffale aperto",
+          "5",
+          "Buono"
+        ],
+        [
+          "Sala Riva",
+          "Tavoli",
+          "Tavolo modulare",
+          "3",
+          "Buono"
+        ]
+      ],
+      "form": [
+        "Spazio",
+        "Categoria",
+        "Arredo",
+        "Quantità",
+        "Stato di conservazione"
+      ]
+    },
+    {
+      "id": "interventi-arredi",
+      "title": "Interventi sugli arredi",
+      "description": "Elenco degli arredi che richiedono controllo, manutenzione o sostituzione.",
+      "metrics": [
+        {
+          "label": "Interventi da pianificare",
+          "value": "4"
+        },
+        {
+          "label": "In valutazione",
+          "value": "3"
+        },
+        {
+          "label": "Conclusi",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Aula o spazio",
+        "Arredo",
+        "Quantità",
+        "Stato di conservazione",
+        "Intervento previsto"
+      ],
+      "rows": [
+        [
+          "Aula Nubi",
+          "Armadio basso",
+          "3",
+          "Da riparare",
+          "Verifica delle ante"
+        ],
+        [
+          "Aula Vela",
+          "Sedia impilabile",
+          "22",
+          "Da verificare",
+          "Controllo delle giunzioni"
+        ],
+        [
+          "Biblioteca Lume",
+          "Tavolo lettura",
+          "4",
+          "Da verificare",
+          "Controllo del piano"
+        ],
+        [
+          "Atrio Vela",
+          "Armadio basso",
+          "2",
+          "Da riparare",
+          "Ripristino delle cerniere"
+        ],
+        [
+          "Laboratorio Nubi",
+          "Sgabello regolabile",
+          "8",
+          "Da verificare",
+          "Controllo delle regolazioni"
+        ],
+        [
+          "Aula Riva",
+          "Tavolo modulare",
+          "10",
+          "Da verificare",
+          "Verifica della stabilità"
+        ],
+        [
+          "Sala Riva",
+          "Tavolo modulare",
+          "3",
+          "Buono",
+          "Nessun intervento"
+        ],
+        [
+          "Aula Lumo",
+          "Sedia impilabile",
+          "24",
+          "Buono",
+          "Nessun intervento"
+        ]
+      ],
+      "form": [
+        "Aula o spazio",
+        "Arredo",
+        "Quantità",
+        "Stato di conservazione",
+        "Intervento previsto"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
